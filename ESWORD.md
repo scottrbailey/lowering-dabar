@@ -7,12 +7,14 @@
 3. [Add them to e-Sword](#3-add-them-to-e-sword)
 4. [Get a lexicon](#4-get-a-lexicon)
 
-These modules are for phones and tablets. They don't display well in the desktop version of e-Sword.
+These modules are for phones and tablets. _They don't display well in the PC version of e-Sword._
 
 ## 1. Install e-Sword
 
-- **Android:** [e-Sword in the Play Store](https://play.google.com/store/apps/details?id=net.esword.esword), $2.99.
-- **iPhone and iPad:** [e-Sword in the App Store](https://apps.apple.com/us/app/e-sword-lt-bible-study-to-go/id634158738), $3.99.
+- **Android:** [e-Sword in the Play Store](https://play.google.com/store/apps/details?id=net.esword.esword), \$2.99.
+- **iPhone:** [e-Sword LT in the App Store](https://apps.apple.com/us/app/e-sword-lt-bible-study-to-go/id634158738), \$3.99.
+- **iPad**: [e-Sword HD in the App Store](https://apps.apple.com/us/app/e-sword-hd-bible-study-to-go/id567008119) \$5.99.
+- **Mac**: [e-Sword X in the App Store](https://apps.apple.com/us/app/e-sword-x-bible-study-extreme/id968437868) \$9.99.
 
 Then open it and go through its first-time setup.
 
@@ -20,14 +22,14 @@ Then open it and go through its first-time setup.
 
 Open this page on your device and tap the ones you want. Save them to your **Downloads** folder.
 
-| Module | Download |
-|---|---|
-| Berean Transliterated Bible, Level 1 | [BTB-L1.zip](https://github.com/scottrbailey/lowering-dabar/releases/download/esword/BTB-L1.zip) |
-| Berean Transliterated Bible, Level 2 | [BTB-L2.zip](https://github.com/scottrbailey/lowering-dabar/releases/download/esword/BTB-L2.zip) |
-| Berean Transliterated Bible, Level 3 | [BTB-L3.zip](https://github.com/scottrbailey/lowering-dabar/releases/download/esword/BTB-L3.zip) |
-| Berean Reverse Interlinear Bible (`BRI+`) | [BRI.zip](https://github.com/scottrbailey/lowering-dabar/releases/download/esword/BRI.zip) |
-| Berean Forward Interlinear Bible (`BFI+`) | [BFI.zip](https://github.com/scottrbailey/lowering-dabar/releases/download/esword/BFI.zip) |
-| Bible in a Hebrew Year, 5787, with calendar | [mjaa-5787.refi](https://github.com/scottrbailey/lowering-dabar/releases/download/esword/mjaa-5787.refi) |
+| Module                                              | Download                                                                                                 |
+|-----------------------------------------------------|----------------------------------------------------------------------------------------------------------|
+| Berean Transliterated Bible, Level 1 (`BTB-L1`)     | [BTB-L1.zip](https://github.com/scottrbailey/lowering-dabar/releases/download/esword/BTB-L1.zip)         |
+| Berean Transliterated Bible, Level 2 (`BTB-L2`)     | [BTB-L2.zip](https://github.com/scottrbailey/lowering-dabar/releases/download/esword/BTB-L2.zip)         |
+| Berean Transliterated Bible, Level 3 (`BTB-L3`)     | [BTB-L3.zip](https://github.com/scottrbailey/lowering-dabar/releases/download/esword/BTB-L3.zip)         |
+| Berean Reverse Interlinear Bible (`BRI+`)           | [BRI.zip](https://github.com/scottrbailey/lowering-dabar/releases/download/esword/BRI.zip)               |
+| Berean Forward Interlinear Bible (`BFI+`)           | [BFI.zip](https://github.com/scottrbailey/lowering-dabar/releases/download/esword/BFI.zip)               |
+| Bible in a Hebrew Year, 5787, with calendar         | [mjaa-5787.refi](https://github.com/scottrbailey/lowering-dabar/releases/download/esword/mjaa-5787.refi) |
 | Bible in a Hebrew Year, 5787, as a daily devotional | [mjaa-5787.devi](https://github.com/scottrbailey/lowering-dabar/releases/download/esword/mjaa-5787.devi) |
 
 Not sure which to choose? See [Choose Your Modules](README.md#2-choose-your-modules).
@@ -41,7 +43,7 @@ Not sure which to choose? See [Choose Your Modules](README.md#2-choose-your-modu
 
 `rmac.dcti` is the same file in `BRI.zip` and `BFI.zip`, so you only need to import it once.
 
-**To update a module**, download it again and repeat these steps, including `rmac.dcti` for an interlinear. If you still have `BSRB`, the old version of `BRI+`, delete it once `BRI+` is working.
+**To update a module**, download it again and repeat these steps, including `rmac.dcti` for an interlinear.
 
 ## 4. Get a Lexicon
 
@@ -51,8 +53,10 @@ For Hebrew, we highly recommend the [Ancient Hebrew Lexicon of the Bible](https:
 
 ## Tips
 
-- **Compare Bibles:** show `BRI+` and `BFI+` together to see the same verse in English and in the original word order.
-- **Bible in a Hebrew Year:** the version with the calendar is under **Reference**, the daily one under **Devotional** or **Today**. The daily one also works in the desktop version of e-Sword.
+- **Audio:** If you install the Berean Standard Bible (`BSB`), e-Sword will give you a play button. You can play the audio on the `BSB` version the flip over to one of our modules and read along. 
+- **Lexicon Compare:** e-Sword is the only app that has a "Lexicon Compare" feature. Setting it to have Strong's or BDB-Thayer on the top and AHLB on the bottom is an incredibly useful feature.
+- **Opening Bible references:** when you click a link to open a Bible reference, it will first load in "popup" mode. You will not be able to open other popups (lexicon, morphology, or translator notes) while in "popup" mode. Click the verse reference on the top of the popup window to load the verse in the Bible window where all features will be available.
+- **Bible in a Hebrew Year:** the version with the calendar is under **Reference**, the daily one under **Devotional** (Android) or **Today** (iPhone/iPad). The daily one also works in the desktop version of e-Sword.
 
 <!-- SCREENSHOT: BRI+ and BFI+ in Compare -->
 
@@ -64,4 +68,4 @@ For Hebrew, we highly recommend the [Ancient Hebrew Lexicon of the Bible](https:
 
 **Tapping a word does nothing.** Install a Hebrew and a Greek lexicon (step 4). e-Sword's settings let you choose which one opens.
 
-**Tapping a grammar code finds nothing.** Import `rmac.dcti` from the same download as the Bible. Older copies don't have our Hebrew codes.
+**Tapping a grammar code finds nothing.** Import `rmac.dcti` from the same download as the Bible. If you have the stock _Robinson's Morphological Analysis Codes_ (RMAC) dictionary installed, you will have to replace it with ours to get the Hebrew morphology definitions.

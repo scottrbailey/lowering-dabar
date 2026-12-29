@@ -16,18 +16,18 @@ All of them use the **Berean Standard Bible** (BSB), a modern, readable translat
 
 **On Android?** You can use any of them:
 
-| | [MySword](MYSWORD.md) | [e-Sword](ESWORD.md) | [MyBible MP](MYBIBLE.md) |
-|---|---|---|---|
-| **Android** | Yes | Yes | Yes |
-| **iPhone and iPad** | No | Yes | Not yet |
-| **Cost** | Free; a $25 donation unlocks some extras | $2.99 on Android, $3.99 on iPhone | Free |
-| **Transliterated Bibles** (`BTB`) | Yes | Yes | No |
-| **Interlinears** (`BRI+`, `BFI+`) | Yes | Yes | Yes, with a simpler display |
-| **Bible in a Hebrew Year** | Yes | Yes | Yes |
+|                                   | [MySword](MYSWORD.md)                     | [e-Sword](ESWORD.md)                                | [MyBible MP](MYBIBLE.md)    |
+|-----------------------------------|-------------------------------------------|-----------------------------------------------------|-----------------------------|
+| **Android**                       | Yes                                       | Yes                                                 | Yes                         |
+| **iPhone and iPad**               | No                                        | Yes                                                 | Coming Soon                 |
+| **Cost**                          | Free; a \$25 donation unlocks some extras | \$2.99 on Android, \$3.99 on iPhone, \$9.99 on iPad | Free                        |
+| **Transliterated Bibles** (`BTB`) | Yes                                       | Yes                                                 | No                          |
+| **Interlinears** (`BRI+`, `BFI+`) | Yes                                       | Yes                                                 | Yes, with a simpler display |
+| **Bible in a Hebrew Year**        | Yes                                       | Yes                                                 | Yes                         |
 
 - **[MySword](MYSWORD.md)** has the most features and settings, and the best display of our interlinears: tap a word, then step through the verse one word at a time. It isn't in the Play Store, so installing it takes a few more steps.
-- **[e-Sword](ESWORD.md)** is one of the original free Bible programs, with thousands of modules. It is the easiest to install, and the one to choose if you use both Android and an iPhone or iPad. Our modules don't display well in its desktop version.
-- **[MyBible MP](MYBIBLE.md)** has the cleanest page. Grammar stays out of the text, and is explained when you tap a word. It has our interlinears, but not the transliterated Bibles. Our modules are for MyBible **MP**, not for the older app named just "MyBible", which is the one in Apple's App Store.
+- **[e-Sword](ESWORD.md)** is one of the original free Bible programs, with thousands of Bible translations, commentaries, and reference books. It is the easiest to install, and the one to choose if you use both Android and an iPhone or iPad. _Our modules don't display well in its desktop version._
+- **[MyBible MP](MYBIBLE.md)** is a great option for our full interlinear modules. Grammar stays out of the text, and is explained when you tap a word. Our modules are for MyBible **MP**. Not for its predecessor, named just "MyBible", which is the one in Apple's App Store.
 
 ---
 
@@ -52,9 +52,9 @@ The English text with each Hebrew, Aramaic or Greek word beside it. It comes in 
 
 - the **original**, in Hebrew or Greek letters;
 - a **transliteration** of it: the same word in our letters, to show how it sounds;
-- the **dictionary form** of the word, which can look quite different, especially in Hebrew.
+- the **dictionary form** of the word, which can look quite different from the inflected word, especially in Hebrew.
 
-An accent shows which syllable to stress: *be·re·shít* is stressed on the last one.
+An accent shows which syllable to stress: *be·re·__shít__* is stressed on the last one.
 
 **Level 1 (`BTB-L1`), for beginners.** Shows the dictionary form of each word, in our letters. This is the form you will find in a lexicon.
 

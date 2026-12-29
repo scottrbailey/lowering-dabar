@@ -11,7 +11,7 @@
 
 ## 1. Install MyBible MP
 
-Get it from [mybible.zone](https://mybible.zone/), which has links to the Play Store and a direct download. It is free.
+Install [MyBible MP](https://play.google.com/store/apps/details?id=ua.mybible.mp) from the Play Store. It is free.
 
 ## 2. Download the Modules
 
@@ -27,13 +27,12 @@ Not sure which to choose? See [Choose Your Modules](README.md#2-choose-your-modu
 
 ## 3. Add Them to MyBible
 
-1. Unzip the Bibles. Each has two files, such as `BRI+.SQLite3` (the Bible) and `BRI+.commentaries.SQLite3` (its footnotes).
-2. Import both files into MyBible. The reading plan isn't zipped, so import it as it is.
+1. From the main menu (vertical bar along the left edge of the screen), tap "Import data", navigate to your Download directory and select the zip file you downloaded. No need to unzip.
+2. MyBible will give you a summary of how many modules will be installed or updated. Continue and reload.
 3. If you don't have a Strong's lexicon in MyBible, install one. The grammar explanations come with our Bibles.
 
 **Don't rename the files.** MyBible names a module after its file, and uses the name to match the footnotes to the Bible.
 
-**To update a module, delete the old one first**, then import the new one. Otherwise MyBible keeps showing the old name and description.
 
 ## 4. Set Up the Display
 
@@ -49,7 +48,7 @@ Turn these on in MyBible's settings:
 
 ## Tips
 
-- **Tap a word** to open it in your lexicon. An explanation of its grammar is at the top.
+- **Tap a word** to open it in your lexicon. An explanation of its grammar (morphology) is at the top.
 - **Links in the headings** need a double tap.
 - **`BRI+`** shows how each word sounds, but not the Hebrew or Greek letters. For those, use `BFI+`. MyBible has room for only one extra line.
 - **In `BFI+`**, brackets mark words the translators added, a dash marks a word that isn't translated on its own, and … marks a word whose English is under another word.
