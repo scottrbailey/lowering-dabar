@@ -1,0 +1,31 @@
+{
+  "url": "https://raw.githubusercontent.com/scottrbailey/lowering-dabar/main/mybible.registry.json",
+  "file_name": "Lowering Dabar.registry.json",
+  "description": "Lowering Dabar: Berean interlinear Bibles and Bible in a Hebrew Year",
+  "modules": [
+    {
+      "download_url": "https://github.com/scottrbailey/lowering-dabar/releases/download/mybible/BRI.mybible.zip",
+      "file_name": "BRI+.zip",
+      "language_code": "en",
+      "description": "Berean Reverse Interlinear Bible (BSB 2026 with Hebrew and Greek, Strong's numbers and grammar)",
+      "update_date": "2026-12-29",
+      "update_info": "(2026-12-29) First version for MyBible."
+    },
+    {
+      "download_url": "https://github.com/scottrbailey/lowering-dabar/releases/download/mybible/BFI.mybible.zip",
+      "file_name": "BFI+.zip",
+      "language_code": "en",
+      "description": "Berean Forward Interlinear Bible (Hebrew and Greek with BSB 2026 English, Strong's numbers and grammar)",
+      "update_date": "2026-12-29",
+      "update_info": "(2026-12-29) First version for MyBible."
+    },
+    {
+      "download_url": "https://github.com/scottrbailey/lowering-dabar/releases/download/mybible/mjaa-5787.mybible.zip",
+      "file_name": "mjaa-5787.dictionary.zip",
+      "language_code": "en",
+      "description": "Bible in a Hebrew Year, 5787: weekly Torah portions, holidays and calendar",
+      "update_date": "2026-12-29",
+      "update_info": "(2026-12-29) First version for MyBible."
+    }
+  ]
+}
