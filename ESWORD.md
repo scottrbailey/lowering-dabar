@@ -53,14 +53,18 @@ For Hebrew, we highly recommend the [Ancient Hebrew Lexicon of the Bible](https:
 
 ## Tips
 
-- **Audio:** If you install the Berean Standard Bible (`BSB`), e-Sword will give you a play button. You can play the audio on the `BSB` version the flip over to one of our modules and read along. 
-- **Lexicon Compare:** e-Sword is the only app that has a "Lexicon Compare" feature. Setting it to have Strong's or BDB-Thayer on the top and AHLB on the bottom is an incredibly useful feature.
+- **Audio:** If you install the Berean Standard Bible (`BSB`), e-Sword will give you a play button. You can play the audio on the `BSB` version, then flip over to one of our modules and read along.
+- **Lexicon Compare:** e-Sword is the only app that has a "Lexicon Compare" feature. Setting it to have Strong's or BDB-Thayer on the top and AHLB on the bottom is an incredibly useful feature. There is a picture below.
 - **Opening Bible references:** when you click a link to open a Bible reference, it will first load in "popup" mode. You will not be able to open other popups (lexicon, morphology, or translator notes) while in "popup" mode. Click the verse reference on the top of the popup window to load the verse in the Bible window where all features will be available.
 - **Bible in a Hebrew Year:** the version with the calendar is under **Reference**, the daily one under **Devotional** (Android) or **Today** (iPhone/iPad). The daily one also works in the desktop version of e-Sword.
 
-<!-- SCREENSHOT: BRI+ and BFI+ in Compare -->
+`BFI+` in the New Testament:
 
-<img src="images/mjaa_day_esword.jpg" width="360" alt="One day's readings in e-Sword"/>
+<img src="images/bfi_esword_nt_crop.png" width="540" alt="Mark 1 in BFI+ in e-Sword"/>
+
+Lexicon Compare, with Strong's above the AHLB, and a day of the Bible in a Hebrew Year:
+
+<img src="images/esword_lex_compare_crop.png" width="360" alt="Lexicon Compare in e-Sword"/> <img src="images/mjaa_day_esword.jpg" width="360" alt="One day's readings in e-Sword"/>
 
 ## Something's Wrong
 

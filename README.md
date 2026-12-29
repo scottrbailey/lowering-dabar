@@ -20,7 +20,7 @@ All of them use the **Berean Standard Bible** (BSB), a modern, readable translat
 |-----------------------------------|-------------------------------------------|-----------------------------------------------------|-----------------------------|
 | **Android**                       | Yes                                       | Yes                                                 | Yes                         |
 | **iPhone and iPad**               | No                                        | Yes                                                 | Coming Soon                 |
-| **Cost**                          | Free; a \$25 donation unlocks some extras | \$2.99 on Android, \$3.99 on iPhone, \$9.99 on iPad | Free                        |
+| **Cost**                          | Free; a \$25 donation unlocks some extras | \$2.99 on Android, \$3.99 on iPhone, \$5.99 on iPad | Free                        |
 | **Transliterated Bibles** (`BTB`) | Yes                                       | Yes                                                 | No                          |
 | **Interlinears** (`BRI+`, `BFI+`) | Yes                                       | Yes                                                 | Yes, with a simpler display |
 | **Bible in a Hebrew Year**        | Yes                                       | Yes                                                 | Yes                         |
@@ -78,7 +78,9 @@ In MyBible MP, the transliteration and Strong's number are shown under the Engli
 
 This module used to be called `BSRB`.
 
-<!-- SCREENSHOT: BRI+ in MySword or e-Sword, with the new colors -->
+<img src="images/bri_mysword_ot_crop.png" width="540" alt="Proverbs 1 in BRI+ in MySword"/>
+
+<img src="images/bri_mysword_nt_crop.png" width="540" alt="Romans 12 in BRI+ in MySword"/>
 
 ### Berean Forward Interlinear Bible
 
@@ -86,7 +88,13 @@ This module used to be called `BSRB`.
 
 The other way around: the Hebrew, Aramaic or Greek in its own word order, with the English under each word. Hebrew runs from right to left. Choose this one to study how a sentence is put together; the English is not meant to be read as sentences.
 
-<!-- SCREENSHOT: BFI+ in MySword, an Old and a New Testament verse -->
+The Old Testament, from right to left:
+
+<img src="images/bfi_mysword_ot_crop.png" width="540" alt="Proverbs 1 in BFI+ in MySword"/>
+
+The New Testament:
+
+<img src="images/bfi_mysword_nt_crop.png" width="540" alt="Romans 12 in BFI+ in MySword"/>
 
 ### Bible in a Hebrew Year
 

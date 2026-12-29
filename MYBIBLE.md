@@ -27,12 +27,11 @@ Not sure which to choose? See [Choose Your Modules](README.md#2-choose-your-modu
 
 ## 3. Add Them to MyBible
 
-1. From the main menu (vertical bar along the left edge of the screen), tap "Import data", navigate to your Download directory and select the zip file you downloaded. No need to unzip.
+1. From the main menu (vertical bar along the left edge of the screen), tap **Import data**, go to your Downloads folder and select the zip file you downloaded. No need to unzip. The reading plan isn't a zip, but you import it the same way.
 2. MyBible will give you a summary of how many modules will be installed or updated. Continue and reload.
 3. If you don't have a Strong's lexicon in MyBible, install one. The grammar explanations come with our Bibles.
 
 **Don't rename the files.** MyBible names a module after its file, and uses the name to match the footnotes to the Bible.
-
 
 ## 4. Set Up the Display
 
@@ -43,8 +42,13 @@ Turn these on in MyBible's settings:
 - **Subheadings**, for section headings and links to parallel passages
 - **Jesus' words**, to show the words of Christ in color
 
-<!-- SCREENSHOT: BRI+ in MyBible MP -->
-<!-- SCREENSHOT: BFI+ in MyBible MP, Old Testament -->
+`BRI+` and `BFI+`, with the lexicon open below the text:
+
+<img src="images/bri_mybible_nt_crop.png" width="360" alt="Matthew 5 in BRI+ in MyBible"/> <img src="images/bfi_mybible_ot_crop.png" width="360" alt="Genesis 1 in BFI+ in MyBible"/>
+
+`BRI+` with **Interlinear format** turned off:
+
+<img src="images/bri_ni_mybible_ot_crop.png" width="360" alt="Genesis 1 in BRI+ in MyBible, with the transliteration in the line"/>
 
 ## Tips
 
@@ -56,7 +60,7 @@ Turn these on in MyBible's settings:
 
 ## Something's Wrong
 
-**The footnotes are missing.** Turn on **Footnotes**, and check that you imported the `.commentaries.SQLite3` file under its original name.
+**The footnotes are missing.** Turn on **Footnotes**, and import the zip file again if they are still missing.
 
 **Everything is on one line.** Turn on **Interlinear format**.
 
