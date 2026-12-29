@@ -38,7 +38,7 @@ Not sure which to choose? See [Choose Your Modules](README.md#2-choose-your-modu
 2. Move everything you downloaded to the `mysword` folder in your device's **Internal storage**. Use the `mysword` folder itself, not one of the folders inside it. There is no need to unzip anything.
 3. Restart MySword. As it starts, it unzips the files and moves them to the right folders.
 
-The interlinears come with a dictionary that explains their grammar codes, named `BRI+` or `BFI+` like the Bible. It is included in the module's zip. Select "Use Bible's morphology dictionary" from the "Preferences" menu.
+The interlinears come with a dictionary that explains their grammar codes, named `BRI+` or `BFI+` like the Bible. It is included in the module's zip. To use it, turn on **Preferences** > **Popups** > **Use Bible's morphology dictionary**.
 
 **To update a module**, download it again and repeat these steps.
 
@@ -50,7 +50,7 @@ For Hebrew, we highly recommend the [Ancient Hebrew Lexicon of the Bible](https:
 
 ## Tips
 
-- **Step through a verse:** in `BRI+` and `BFI+`, tap a word or its grammar code, and use the arrows in the popup to go to the next one. If it is not enabled, select "Use Bible's morphology dictionary", "Strong popup navigation" and "Strong popup with Morphology" from the "Popups" menu.
+- **Step through a verse:** in `BRI+` and `BFI+`, tap a word or its grammar code, and use the arrows in the popup to go to the next one. If you don't see the arrows, go to **Preferences** > **Popups** and turn on **Use Bible's morphology dictionary**, **Strong popup navigation** and **Strong popup with Morphology**.
 - **Colors** follow your MySword theme, light or dark, in `BRI+` and `BFI+`.
 - **Bible in a Hebrew Year** is under **Books**. Start from its Index page.
 
