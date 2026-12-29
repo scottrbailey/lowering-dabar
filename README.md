@@ -80,7 +80,7 @@ The New Testament in Level 3:
 
 The BSB in normal English word order. Under each word or phrase you see the Hebrew, Aramaic or Greek behind it, how to say it, its Strong's number, and a short grammar code such as `V-APM-NMS`. Tap the number for the lexicon, or the code for an explanation in plain English.
 
-In MyBible MP, the transliteration and Strong's number are shown under the English, and the grammar when you tap a word.
+In MyBible MP, you choose in the app's settings which lines you see under the Hebrew or Greek word.
 
 This module used to be called `BSRB`.
 

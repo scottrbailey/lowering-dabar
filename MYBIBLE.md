@@ -48,13 +48,13 @@ Turn these on in MyBible's settings:
 
 `BRI+` with **Interlinear format** turned off:
 
-<img src="images/bri_ni_mybible_ot.png" width="360" alt="Genesis 1 in BRI+ in MyBible, with the transliteration in the line"/>
+<img src="images/bri_ni_mybible_ot.png" width="360" alt="Genesis 1 in BRI+ in MyBible, with the Hebrew in the line"/>
 
 ## Tips
 
 - **Tap a word** to open it in your lexicon. An explanation of its grammar (morphology) is at the top.
 - **Links in the headings** need a double tap.
-- **`BRI+`** shows how each word sounds, but not the Hebrew or Greek letters. For those, use `BFI+`. MyBible has room for only one extra line.
+- **How a word sounds:** MyBible's settings can add lines with the pronunciation and a short meaning. They are for the word's dictionary form, which can differ from the word in the verse.
 - **In `BFI+`**, brackets mark words the translators added, a dash marks a word that isn't translated on its own, and … marks a word whose English is under another word.
 - **Bible in a Hebrew Year:** open the menu, tap **Open dictionary window** and choose `mjaa-5787`.
 
