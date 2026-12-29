@@ -14,12 +14,15 @@ All of them use the **Berean Standard Bible** (BSB), a modern, readable translat
 
 **On an iPhone or iPad?** Use [e-Sword](ESWORD.md). It is the only one of the three that runs our modules there.
 
+**On a computer?** Use [MyBible MP](MYBIBLE.md).
+
 **On Android?** You can use any of them:
 
 |                                   | [MySword](MYSWORD.md)                     | [e-Sword](ESWORD.md)                                | [MyBible MP](MYBIBLE.md)    |
 |-----------------------------------|-------------------------------------------|-----------------------------------------------------|-----------------------------|
 | **Android**                       | Yes                                       | Yes                                                 | Yes                         |
 | **iPhone and iPad**               | No                                        | Yes                                                 | Coming Soon                 |
+| **Windows, Mac and Linux**        | No                                        | No                                                  | Yes, or in your browser     |
 | **Cost**                          | Free; a \$25 donation unlocks some extras | \$2.99 on Android, \$3.99 on iPhone, \$5.99 on iPad | Free                        |
 | **Transliterated Bibles** (`BTB`) | Yes                                       | Yes                                                 | No                          |
 | **Interlinears** (`BRI+`, `BFI+`) | Yes                                       | Yes                                                 | Yes, with a simpler display |
@@ -27,7 +30,7 @@ All of them use the **Berean Standard Bible** (BSB), a modern, readable translat
 
 - **[MySword](MYSWORD.md)** has the most features and settings, and the best display of our interlinears: tap a word, then step through the verse one word at a time. It isn't in the Play Store, so installing it takes a few more steps.
 - **[e-Sword](ESWORD.md)** is one of the original free Bible programs, with thousands of Bible translations, commentaries, and reference books. It is the easiest to install, and the one to choose if you use both Android and an iPhone or iPad. _Our modules are for phones and tablets, and don't display well in e-Sword on a PC._
-- **[MyBible MP](MYBIBLE.md)** is a great option for our full interlinear modules. Grammar stays out of the text, and is explained when you tap a word. Our modules are for MyBible **MP**. Not for its predecessor, named just "MyBible", which is the one in Apple's App Store.
+- **[MyBible MP](MYBIBLE.md)** is a great option for our full interlinear modules. Grammar stays out of the text, and is explained when you tap a word. It also runs on Windows, Mac, Linux and in your browser. Our modules are for MyBible **MP**, not for its predecessor, named just "MyBible", which is the one in Apple's App Store.
 
 ---
 
@@ -118,7 +121,7 @@ Everything you need is in the guide for your app, including the downloads:
 
 - **[MySword](MYSWORD.md)** (Android)
 - **[e-Sword](ESWORD.md)** (Android, iPhone and iPad)
-- **[MyBible MP](MYBIBLE.md)** (Android)
+- **[MyBible MP](MYBIBLE.md)** (Android, Windows, Mac, Linux and web)
 
 ---
 

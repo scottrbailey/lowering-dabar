@@ -1,4 +1,4 @@
-# MyBible MP (Android)
+# MyBible MP (Android, Windows, Mac, Linux and Web)
 
 [← All apps and modules](README.md)
 
@@ -11,7 +11,11 @@
 
 ## 1. Install MyBible MP
 
-Install [MyBible MP](https://play.google.com/store/apps/details?id=ua.mybible.mp) from the Play Store. It is free.
+It is free on all of them:
+
+- **Android:** [MyBible MP](https://play.google.com/store/apps/details?id=ua.mybible.mp) in the Play Store
+- **Windows, Mac and Linux:** [MyBible's download page](https://mybible.zone/mp/download/)
+- **In your browser:** [mp.mybible.zone](https://mp.mybible.zone), with nothing to install
 
 ## 2. Download the Modules
 
