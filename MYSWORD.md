@@ -35,9 +35,8 @@ Not sure which to choose? See [Choose Your Modules](README.md#2-choose-your-modu
 ## 3. Add Them to MySword
 
 1. Open a file manager, such as **Files by Google**.
-2. Move the zip files to the `mysword` folder in your device's **Internal storage**. Use the `mysword` folder itself, not `mysword/bibles`. There is no need to unzip them.
-3. Move `mjaa-5787.bok.mybible`, which isn't a zip, to `mysword/books`. <!-- CHECK: is this the right folder? -->
-4. Restart MySword.
+2. Move everything you downloaded to the `mysword` folder in your device's **Internal storage**. Use the `mysword` folder itself, not one of the folders inside it. There is no need to unzip anything.
+3. Restart MySword. As it starts, it unzips the files and moves them to the right folders.
 
 The interlinears come with a dictionary that explains their grammar codes, named `BRI+` or `BFI+` like the Bible.
 
@@ -59,7 +58,7 @@ For Hebrew, we highly recommend the [Ancient Hebrew Lexicon of the Bible](https:
 
 ## Something's Wrong
 
-**A module doesn't show up.** Restart MySword. If it is still missing, check that the zip was in the `mysword` folder and that its name ends in `.bbl.zip`.
+**A module doesn't show up.** Restart MySword. If it is still missing, check that you put the file in the `mysword` folder itself, not in a folder inside it.
 
 **Tapping a word does nothing.** Install a Hebrew and a Greek lexicon (step 4). MySword's settings let you choose which one opens.
 
