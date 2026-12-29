@@ -7,14 +7,13 @@
 3. [Add them to e-Sword](#3-add-them-to-e-sword)
 4. [Get a lexicon](#4-get-a-lexicon)
 
-These modules are for phones and tablets. _They don't display well in the PC version of e-Sword._
+These modules are for phones and tablets. _They don't display well in e-Sword on a PC._
 
 ## 1. Install e-Sword
 
 - **Android:** [e-Sword in the Play Store](https://play.google.com/store/apps/details?id=net.esword.esword), \$2.99.
 - **iPhone:** [e-Sword LT in the App Store](https://apps.apple.com/us/app/e-sword-lt-bible-study-to-go/id634158738), \$3.99.
-- **iPad**: [e-Sword HD in the App Store](https://apps.apple.com/us/app/e-sword-hd-bible-study-to-go/id567008119) \$5.99.
-- **Mac**: [e-Sword X in the App Store](https://apps.apple.com/us/app/e-sword-x-bible-study-extreme/id968437868) \$9.99.
+- **iPad:** [e-Sword HD in the App Store](https://apps.apple.com/us/app/e-sword-hd-bible-study-to-go/id567008119), \$5.99.
 
 Then open it and go through its first-time setup.
 
