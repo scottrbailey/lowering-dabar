@@ -56,17 +56,23 @@ The English text with each Hebrew, Aramaic or Greek word beside it. It comes in 
 
 An accent shows which syllable to stress: *be·re·__shít__* is stressed on the last one.
 
+The pictures below show the same verses of Psalm 119 in each level.
+
 **Level 1 (`BTB-L1`), for beginners.** Shows the dictionary form of each word, in our letters. This is the form you will find in a lexicon.
 
-<img src="images/BTB_L1_OT.jpg" width="480" alt="BTB-L1 in MySword"/>
+<img src="images/btbl1_esword_ot.png" width="540" alt="Psalm 119 in BTB-L1 in e-Sword"/>
 
 **Level 2 (`BTB-L2`), intermediate.** Shows the word as it is in the verse, in our letters, with the dictionary form below it if that is different.
 
-<img src="images/BTB_L2_OT.jpg" width="480" alt="BTB-L2 in MySword"/>
+<img src="images/btbl2_esword_ot.png" width="540" alt="Psalm 119 in BTB-L2 in e-Sword"/>
 
 **Level 3 (`BTB-L3`), advanced.** Shows the word in Hebrew or Greek letters, with the transliteration below it.
 
-<img src="images/BTB_L3_OT.jpg" width="480" alt="BTB-L3 in MySword"/>
+<img src="images/btbl3_esword_ot.png" width="540" alt="Psalm 119 in BTB-L3 in e-Sword"/>
+
+The New Testament in Level 3:
+
+<img src="images/btbl3_mysword_nt.png" width="540" alt="Romans 12 in BTB-L3 in MySword"/>
 
 ### Berean Reverse Interlinear Bible
 
@@ -78,9 +84,9 @@ In MyBible MP, the transliteration and Strong's number are shown under the Engli
 
 This module used to be called `BSRB`.
 
-<img src="images/bri_mysword_ot_crop.png" width="540" alt="Proverbs 1 in BRI+ in MySword"/>
+<img src="images/bri_mysword_ot.png" width="540" alt="Proverbs 1 in BRI+ in MySword"/>
 
-<img src="images/bri_mysword_nt_crop.png" width="540" alt="Romans 12 in BRI+ in MySword"/>
+<img src="images/bri_mysword_nt.png" width="540" alt="Romans 12 in BRI+ in MySword"/>
 
 ### Berean Forward Interlinear Bible
 
@@ -90,11 +96,11 @@ The other way around: the Hebrew, Aramaic or Greek in its own word order, with t
 
 The Old Testament, from right to left:
 
-<img src="images/bfi_mysword_ot_crop.png" width="540" alt="Proverbs 1 in BFI+ in MySword"/>
+<img src="images/bfi_mysword_ot.png" width="540" alt="Proverbs 1 in BFI+ in MySword"/>
 
 The New Testament:
 
-<img src="images/bfi_mysword_nt_crop.png" width="540" alt="Romans 12 in BFI+ in MySword"/>
+<img src="images/bfi_mysword_nt.png" width="540" alt="Romans 12 in BFI+ in MySword"/>
 
 ### Bible in a Hebrew Year
 

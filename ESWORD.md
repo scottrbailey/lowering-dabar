@@ -57,13 +57,19 @@ For Hebrew, we highly recommend the [Ancient Hebrew Lexicon of the Bible](https:
 - **Opening Bible references:** when you click a link to open a Bible reference, it will first load in "popup" mode. You will not be able to open other popups (lexicon, morphology, or translator notes) while in "popup" mode. Click the verse reference on the top of the popup window to load the verse in the Bible window where all features will be available.
 - **Bible in a Hebrew Year:** the version with the calendar is under **Reference**, the daily one under **Devotional** (Android) or **Today** (iPhone/iPad). The daily one also works in the desktop version of e-Sword.
 
-`BFI+` in the New Testament:
+`BRI+`:
 
-<img src="images/bfi_esword_nt_crop.png" width="540" alt="Mark 1 in BFI+ in e-Sword"/>
+<img src="images/bri_esword_ot.png" width="540" alt="Genesis 1 in BRI+ in e-Sword"/>
+
+`BFI+` in the Old and the New Testament:
+
+<img src="images/bfi_esword_ot.png" width="540" alt="Genesis 1 in BFI+ in e-Sword"/>
+
+<img src="images/bfi_esword_nt.png" width="540" alt="Mark 1 in BFI+ in e-Sword"/>
 
 Lexicon Compare, with Strong's above the AHLB, and a day of the Bible in a Hebrew Year:
 
-<img src="images/esword_lex_compare_crop.png" width="360" alt="Lexicon Compare in e-Sword"/> <img src="images/mjaa_day_esword.jpg" width="360" alt="One day's readings in e-Sword"/>
+<img src="images/esword_lex_compare.png" width="360" alt="Lexicon Compare in e-Sword"/> <img src="images/mjaa_day_esword.jpg" width="360" alt="One day's readings in e-Sword"/>
 
 ## Something's Wrong
 

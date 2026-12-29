@@ -56,7 +56,7 @@ For Hebrew, we highly recommend the [Ancient Hebrew Lexicon of the Bible](https:
 
 Tapping a word opens your lexicon, with the grammar in short above it. Tap the green grammar code for the full explanation:
 
-<img src="images/mysword_lexicon_popup_crop.png" width="320" alt="The lexicon popup in MySword"/> <img src="images/mysword_morph_popup_crop.png" width="320" alt="The full explanation of a grammar code in MySword"/>
+<img src="images/mysword_lexicon_popup.png" width="320" alt="The lexicon popup in MySword"/> <img src="images/mysword_morph_popup.png" width="320" alt="The full explanation of a grammar code in MySword"/>
 
 ## Something's Wrong
 

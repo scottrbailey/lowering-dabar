@@ -44,11 +44,11 @@ Turn these on in MyBible's settings:
 
 `BRI+` and `BFI+`, with the lexicon open below the text:
 
-<img src="images/bri_mybible_nt_crop.png" width="360" alt="Matthew 5 in BRI+ in MyBible"/> <img src="images/bfi_mybible_ot_crop.png" width="360" alt="Genesis 1 in BFI+ in MyBible"/>
+<img src="images/bri_mybible_nt.png" width="360" alt="Matthew 5 in BRI+ in MyBible"/> <img src="images/bfi_mybible_ot.png" width="360" alt="Genesis 1 in BFI+ in MyBible"/>
 
 `BRI+` with **Interlinear format** turned off:
 
-<img src="images/bri_ni_mybible_ot_crop.png" width="360" alt="Genesis 1 in BRI+ in MyBible, with the transliteration in the line"/>
+<img src="images/bri_ni_mybible_ot.png" width="360" alt="Genesis 1 in BRI+ in MyBible, with the transliteration in the line"/>
 
 ## Tips
 
