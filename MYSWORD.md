@@ -54,7 +54,7 @@ For Hebrew, we highly recommend the [Ancient Hebrew Lexicon of the Bible](https:
 - **Colors** follow your MySword theme, light or dark, in `BRI+` and `BFI+`.
 - **Bible in a Hebrew Year** is under **Books**. Start from its Index page.
 
-<!-- SCREENSHOT: the popup in BRI+ or BFI+, with its arrows -->
+<img src="images/popup_mysword.jpg" width="360" alt="MySword's popup for a word in BRI+, with arrows to the previous and next word"/>
 
 ## Something's Wrong
 
