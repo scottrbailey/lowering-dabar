@@ -26,6 +26,14 @@
       "description": "Bible in a Hebrew Year, 5787: weekly Torah portions, holidays and calendar",
       "update_date": "2026-12-30",
       "update_info": "(2026-12-30) First version for MyBible."
+    },
+    {
+      "download_url": "https://github.com/scottrbailey/lowering-dabar/releases/download/mybible/AHLB.bundle.zip",
+      "file_name": "AHLB.dictionary.zip",
+      "language_code": "en",
+      "description": "Ancient Hebrew Lexicon of the Bible, by Jeff A. Benner (Hebrew Strong's lexicon with the ancient picture letters)",
+      "update_date": "2026-12-31",
+      "update_info": "(2026-12-31) First version for MyBible."
     }
   ]
 }
