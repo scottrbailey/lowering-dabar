@@ -40,6 +40,8 @@ Not sure which to choose? See [Choose Your Modules](README.md#2-choose-your-modu
 
 The interlinears come with a dictionary that explains their grammar codes, named `BRI+` or `BFI+` like the Bible. It is included in the module's zip. To use it, turn on **Preferences** > **Popups** > **Use Bible's morphology dictionary**.
 
+The zip also has two books, `HebrewGrammar` and `GreekGrammar`. Tap a term in a grammar explanation to read about it there. They are the [unfoldingWord® Hebrew Grammar](https://uhg.readthedocs.io/en/latest/front.html) and [unfoldingWord® Greek Grammar](https://ugg.readthedocs.io/en/latest/front.html), © unfoldingWord, shared under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+
 **To update a module**, download it again and repeat these steps.
 
 ## 4. Get a Lexicon
