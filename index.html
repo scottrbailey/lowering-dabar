@@ -42,16 +42,16 @@ a { color: inherit; }
 a:focus-visible, button:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; border-radius: 6px; }
 .wrap { width: min(100% - 2rem, 70rem); margin-inline: auto; }
 
-/* The channel banner, fading into the page */
+/* The channel banner, fading into the page. The wide one has the tagline in it. */
 .banner { position: relative; margin: 0; background: var(--night); }
 .banner img { width: 100%; }
 .banner::after { content: ""; position: absolute; inset: 0 0 -1px; background: linear-gradient(transparent 90%, var(--night)); }
-@media (min-width: 700px) {
-  .banner { max-width: 1983px; margin-inline: auto; }
-  .banner::after { background:
-    linear-gradient(transparent 90%, var(--night)),
-    radial-gradient(ellipse 34% 45% at 0 100%, var(--night) 30%, transparent),
-    radial-gradient(ellipse 38% 48% at 100% 100%, var(--night) 62%, transparent); }
+@media (min-width: 900px) {
+  .banner { max-width: 1534px; margin-inline: auto; }
+  .intro .tagline, .intro .motto { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+}
+@media (min-width: 1534px) {
+  .banner::after { background: linear-gradient(transparent 90%, var(--night)), linear-gradient(90deg, var(--night), transparent 6%, transparent 94%, var(--night)); }
 }
 
 .intro { text-align: center; padding-block: clamp(1rem, 3vw, 2rem) clamp(2.5rem, 6vw, 4rem); }
@@ -112,8 +112,8 @@ footer p:first-child { margin: 0; }
 <header>
   <h1 class="banner">
     <picture>
-      <source media="(min-width: 700px)" srcset="images/site/header-wide.jpg" width="1983" height="366">
-      <img src="images/site/header-narrow.jpg" width="1200" height="366" alt="Lowering Dabar" fetchpriority="high">
+      <source media="(min-width: 900px)" srcset="images/site/header-wide.jpg" width="1534" height="506">
+      <img src="images/site/header-narrow.jpg" width="940" height="283" alt="Lowering Dabar" fetchpriority="high">
     </picture>
   </h1>
   <div class="intro wrap">
