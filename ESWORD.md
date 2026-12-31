@@ -69,7 +69,8 @@ For Hebrew, we highly recommend the [Ancient Hebrew Lexicon of the Bible](https:
 
 Lexicon Compare, with Strong's above the AHLB, and a day of the Bible in a Hebrew Year:
 
-<img src="images/esword_lex_compare.png" width="360" alt="Lexicon Compare in e-Sword"/> <img src="images/mjaa_day_esword.jpg" width="360" alt="One day's readings in e-Sword"/>
+<img src="images/esword_lex_compare.png" width="360" alt="Lexicon Compare in e-Sword"/> 
+<img src="images/mjaa_day_esword.jpg" width="360" alt="One day's readings in e-Sword"/>
 
 ## Something's Wrong
 
