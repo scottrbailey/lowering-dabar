@@ -37,10 +37,17 @@ Give MyBible our list once, and our modules show up in its **Modules** window wi
 | Berean Reverse Interlinear Bible (`BRI+`) | Bible modules |
 | Berean Forward Interlinear Bible (`BFI+`) | Bible modules |
 | Bible in a Hebrew Year (`mjaa-5787`) | Dictionaries |
+| Ancient Hebrew Lexicon of the Bible (`AHLB`) | Dictionaries |
 
 Not sure which to choose? See [Choose Your Modules](README.md#1-choose-your-modules). The transliterated Bibles (`BTB`) aren't available for MyBible.
 
-If you don't have a Strong's lexicon in MyBible, install one from the same **Modules** window. The grammar explanations come with our Bibles.
+### Get a Lexicon
+
+Tapping a word opens it in a Strong's lexicon. The grammar explanations come with our Bibles, but you need a lexicon for the words themselves.
+
+For Hebrew, we highly recommend the [Ancient Hebrew Lexicon of the Bible](https://www.ancient-hebrew.org/ahlb/) (`AHLB`) by Jeff A. Benner, which is in our list with his permission. It shows the ancient picture letters, how they form concrete root words, and how other words grow from the same root. Read its introduction first, or watch this short [introduction video](https://www.youtube.com/watch?v=wc1pV8E3L_Q). The introduction is under **About this lexicon**, at the bottom of every entry.
+
+`AHLB` is only for Hebrew. For Greek, install another Strong's lexicon from the same **Modules** window. To see MyBible's own modules again, turn off **From extra registries only**.
 
 ## 3. Or Import the Files Yourself
 
@@ -51,6 +58,7 @@ Skip this if you added our list. If the list doesn't work for you, download the 
 | Berean Reverse Interlinear Bible (`BRI+`) | [BRI.mybible.zip](https://github.com/scottrbailey/lowering-dabar/releases/download/mybible/BRI.mybible.zip) |
 | Berean Forward Interlinear Bible (`BFI+`) | [BFI.mybible.zip](https://github.com/scottrbailey/lowering-dabar/releases/download/mybible/BFI.mybible.zip) |
 | Bible in a Hebrew Year, 5787 | [mjaa-5787.mybible.zip](https://github.com/scottrbailey/lowering-dabar/releases/download/mybible/mjaa-5787.mybible.zip) |
+| Ancient Hebrew Lexicon of the Bible (`AHLB`) | [AHLB.bundle.zip](https://github.com/scottrbailey/lowering-dabar/releases/download/mybible/AHLB.bundle.zip) |
 
 1. From the main menu, tap **Import data**, go to your Downloads folder and select the zip file. No need to unzip.
 2. MyBible will give you a summary of how many modules will be installed or updated. Continue and restart.
