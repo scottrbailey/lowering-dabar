@@ -38,7 +38,7 @@ Give MyBible our list once, and our modules show up in its **Modules** window wi
 | Berean Forward Interlinear Bible (`BFI+`) | Bible modules |
 | Bible in a Hebrew Year (`mjaa-5787`) | Dictionaries |
 
-Not sure which to choose? See [Choose Your Modules](README.md#2-choose-your-modules). The transliterated Bibles (`BTB`) aren't available for MyBible.
+Not sure which to choose? See [Choose Your Modules](README.md#1-choose-your-modules). The transliterated Bibles (`BTB`) aren't available for MyBible.
 
 If you don't have a Strong's lexicon in MyBible, install one from the same **Modules** window. The grammar explanations come with our Bibles.
 
