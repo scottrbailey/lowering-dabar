@@ -31,7 +31,7 @@ Open this page on your device and tap the ones you want. Save them to your **Dow
 | Bible in a Hebrew Year, 5787, with calendar         | [mjaa-5787.refi](https://github.com/scottrbailey/lowering-dabar/releases/download/esword/mjaa-5787.refi) |
 | Bible in a Hebrew Year, 5787, as a daily devotional | [mjaa-5787.devi](https://github.com/scottrbailey/lowering-dabar/releases/download/esword/mjaa-5787.devi) |
 
-Not sure which to choose? See [Choose Your Modules](README.md#2-choose-your-modules).
+Not sure which to choose? See [Choose Your Modules](README.md#1-choose-your-modules).
 
 ## 3. Add Them to e-Sword
 

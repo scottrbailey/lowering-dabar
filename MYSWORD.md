@@ -30,7 +30,7 @@ Open this page on your device and tap the ones you want. Save them to your **Dow
 | Berean Forward Interlinear Bible (`BFI+`) | [BFI.bbl.zip](https://github.com/scottrbailey/lowering-dabar/releases/download/mysword/BFI.bbl.zip) |
 | Bible in a Hebrew Year, 5787 | [mjaa-5787.bok.mybible](https://github.com/scottrbailey/lowering-dabar/releases/download/mysword/mjaa-5787.bok.mybible) |
 
-Not sure which to choose? See [Choose Your Modules](README.md#2-choose-your-modules).
+Not sure which to choose? See [Choose Your Modules](README.md#1-choose-your-modules).
 
 ## 3. Add Them to MySword
 
